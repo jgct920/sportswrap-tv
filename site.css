@@ -96,3 +96,6 @@ img[src$="/show-logo.png"]{height:auto;object-fit:contain}
   .fire-tv-news { flex-direction: column; align-items: flex-start; gap: .65rem; }
   .fire-tv-logo { width: 80px; }
 }
+
+/* Fan engagement launch teaser */
+.fan-teaser{background:#0b1020;color:#fff;border-bottom:1px solid #f37c2040;padding:36px 0}.fan-teaser-inner{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:36px}.fan-teaser .eyebrow{color:#ffae72;margin-bottom:13px}.fan-teaser h2{font-size:clamp(32px,3.6vw,53px);letter-spacing:-.04em}.fan-teaser h2 span{color:#f37c20}.fan-teaser-copy>p:not(.eyebrow){color:#d0d5df;font-size:16px;line-height:1.5;max-width:430px;margin:15px 0 22px}.fan-teaser-media{display:block;border-radius:8px;overflow:hidden;border:1px solid #f37c205e}.fan-teaser-media img{width:100%;height:auto;aspect-ratio:1671/940;object-fit:cover;transition:transform .25s}.fan-teaser-media:hover img{transform:scale(1.015)}@media(max-width:700px){.fan-teaser{padding:27px 0}.fan-teaser-inner{grid-template-columns:1fr;gap:24px}.fan-teaser-copy>p:not(.eyebrow){margin:12px 0 17px}.fan-teaser-media{max-width:600px}}@media(prefers-reduced-motion:reduce){.fan-teaser-media img{transition:none}.fan-teaser-media:hover img{transform:none}}
